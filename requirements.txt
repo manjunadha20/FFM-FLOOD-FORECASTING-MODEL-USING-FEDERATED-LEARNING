@@ -1,0 +1,13 @@
+numpy>=2.1
+pandas>=2.2
+matplotlib>=3.10
+keras>=3.6
+tensorflow>=2.20
+h5py>=3.13
+protobuf>=5
+scikit-learn>=1.6
+seaborn>=0.13
+
+
+
+ 
